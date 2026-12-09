@@ -101,7 +101,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"part\".",
-    "body": "My favorite commit message words are:\n\n1. part (used 156 times)\n2. day (used 146 times)\n3. add (used 101 times)\n4. solution (used 99 times)\n5. 2 (used 75 times)",
+    "body": "My favorite commit message words are:\n\n1. part (used 161 times)\n2. day (used 150 times)\n3. add (used 101 times)\n4. solution (used 101 times)\n5. 2 (used 76 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -185,14 +185,14 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/82685a380bb90f25efaaf1eb6d09708fb2e14e9b\">82685a3</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/20164947577cb832d95b74d893c5b329cec9a6f8\">2016494</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/2f93cd570bf492e39379f5b3f3372aa0a8078f4e\">2f93cd5</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/78eb7b7230be31013b6da0bbc6eb66d9c22c7703\">78eb7b7</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/b61b3cfde94e3643b0856c41fcd19f7fb28231e7\">b61b3cf</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/525b1ae2619cb6641e877205c2604fb6200edf4f\">525b1ae</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/d7693437c1a01a4d1356bc4cbb29c3dc84bb933e\">d769343</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/94b99df336a4899358600e773745a306095c2b46\">94b99df</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/a60ba7492ec861dc785f00b0786ff11857ee3d74\">a60ba74</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/82685a380bb90f25efaaf1eb6d09708fb2e14e9b\">82685a3</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/20164947577cb832d95b74d893c5b329cec9a6f8\">2016494</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/2f93cd570bf492e39379f5b3f3372aa0a8078f4e\">2f93cd5</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
     "id": "midnight-commits",
     "tier": 0,
     "desc": "I commit at midnight.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/78a34d8e97fab5735646fee561748d5e545c8afc\">78a34d8</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/d47c79e83bc1708030287490374289f3c70a5a7b\">d47c79e</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/8434608eda17253b7856fb4c12d89504347922ec\">8434608</a>\n- <a href=\"https://github.com/dancarroll/qmk-bongo/commit/cb60a2789960ca934254452848c4d1b6871f0cd4\">cb60a27</a>\n- <a href=\"https://github.com/dancarroll/qmk-bongo/commit/0a72559f5985dc2de0a076909fb37ab652a14f72\">0a72559</a>\n- <a href=\"https://github.com/dancarroll/qmk-bongo/commit/9ebddc405559fbdec4d7fe713a81526320dea6a5\">9ebddc4</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/8e9444de1b513b4e6b1f7cf51eefde5eb588baac\">8e9444d</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/78a34d8e97fab5735646fee561748d5e545c8afc\">78a34d8</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/d47c79e83bc1708030287490374289f3c70a5a7b\">d47c79e</a>\n- <a href=\"https://github.com/dancarroll/aoc_dart/commit/8434608eda17253b7856fb4c12d89504347922ec\">8434608</a>\n- <a href=\"https://github.com/dancarroll/qmk-bongo/commit/cb60a2789960ca934254452848c4d1b6871f0cd4\">cb60a27</a>\n- <a href=\"https://github.com/dancarroll/qmk-bongo/commit/0a72559f5985dc2de0a076909fb37ab652a14f72\">0a72559</a>",
     "image": "https://my-badges.github.io/my-badges/midnight-commits.png"
   }
 ]
